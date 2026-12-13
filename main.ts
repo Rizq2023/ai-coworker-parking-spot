@@ -11,8 +11,8 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const LINE =
-  "HR gave my AI coworker a parking spot. It doesn't drive. " +
-  "I park six blocks away and pass its empty space daily.";
+  "HR painted my AI coworker's name on a parking spot. It doesn't drive. " +
+  "I got a $75 ticket for using it on its day off.";
 
 const OUT = "/output/entry.txt";
 const MIN_CHARS = 1;
